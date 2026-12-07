@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;   
+    /*background-image: url("../img/surfing-2686450_1920.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;*/
+}
+main video{
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    z-index: -1;
+}
+main header nav:first-child{
+    background-color: white;
+    padding: 0.3rem 1rem;
+    font-size: 0.9rem;
+}
+header nav:first-child ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+header nav:first-child li:first-child{
+    border-right: 1px solid #999999;
+    padding-right: 1rem;
+}
+header nav:first-child li:first-child a{
+    color: #999999;
+}
+main header nav:first-child li:nth-child(3),
+main header nav:first-child li:nth-child(6) {
+    margin-left: auto;
+}
+main header nav:first-child img {
+    display: block;
+    width: 1.2rem;
+}
+header nav:first-child li:nth-child(6) a{
+    display: inline-block;
+    padding: 0.3rem 1rem;
+    border-radius: 2rem;
+    background-color: black;
+    color: white;
+}
+header nav:last-child{
+    padding: 1rem;
+}
+header nav:last-child > ul{
+    display: flex;
+    align-items: center;
+}
+main header nav:last-child > ul > li:first-child,
+main header nav:last-child > ul > li:last-child{
+    flex: 1;
+    display: flex;
+}
+main header nav:last-child > ul > li:last-child {
+    justify-content: flex-end;  
+}
+main header nav:last-child li ul {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    background-color: white;
+    padding: 0.8rem 1.6rem;
+    border-radius: 2rem;
+}
+main header nav:last-child li ul a{
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+main header nav:last-child li ul img{
+    display: block;
+    width: 1.4rem;
+}
+main header nav:last-child > ul > li:first-child span:first-child {
+    width: 1.3rem;
+    overflow: hidden;
+}
+main header nav:last-child > ul > li:first-child span:first-child img {
+    width: auto;
+    height: 0.9rem;
+    transition: margin-left 0.8s;
+}
+main header nav:last-child > ul > li:first-child a:hover span:first-child img {
+    margin-left: -4.16rem;
+}
+main header nav:last-child > ul > li:nth-child(2) img {
+    display: block;
+    width: 15rem;
+}
+main header nav:last-child > ul > li:first-child li:last-child {
+    display: none;
+}
+main header nav:last-child > ul > li:last-child span {
+    border: 1px solid black;
+    border-radius: 0.3rem;
+    padding: 0 0.4rem;
+    font-size: 0.8rem;
+}
+main header nav:last-child > ul > li:first-child ul {
+    transition: background-color 0.3s; 
+}
+main header nav:last-child > ul > li:first-child > ul:hover{
+    background-color: black;
+}
+main header nav:last-child > ul > li:first-child ul:hover a {
+    color: white;
+}
+main header nav:last-child > ul > li:first-child ul:hover img {
+    filter: invert(1);  
+}
+main h1{
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 6rem;
+}
+main > p{
+    text-align: right;
+    padding: 2rem 6rem 2rem 2rem;  ;
+}
+main > p a{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background-color: white;
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+}
+main > p a img{
+    display: none;
+    width: 1rem;
+}
+main > p a:hover{
+    background-color: black;
+    color: white;
+}
+main > p a:hover img{
+    display: block;
+}
+section ul ul{
+    display: none;
+}
+section li:hover ul{
+    display: block;
+}
+section img{
+    display: block;
+    width: 15rem;
+}
+body>a{
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    z-index: 2;
+    width: 3rem;
+    height: 3rem;
+    background-color: black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transsition: transform 0.3s, background-color 0.3s;
+}
+body>a img{
+    width: 1.5rem;
+}
+body >a:hover{
+    transform: scale(1.1);
+    background-color: white;
+}
+body > a:hover img {
+    filter: invert(1);
+}
+@media (max-width: 770px) {
+    main header nav:first-child li:nth-child(1), main header nav:first-child li:nth-child(2), main header nav:first-child li:nth-child(6){
+    display: none;
+    }
+    main header nav:first-child li:nth-child(5) {
+    margin-right: auto;
+    }
+    main header nav:last-child li ul {
+        background-color: transparent;
+        padding: 0;
+        gap: 1rem;  
+    }
+    main header nav:last-child > ul > li:first-child span:last-child {
+        display: none;
+    }
+    main header nav:last-child > ul > li:first-child span:first-child {
+        width: 1.4rem;
+    }
+    main header nav:last-child > ul > li:first-child span:first-child img {
+        height: 1.1rem;
+        transition: none;
+    }
+    main header nav:last-child > ul > li:first-child a:hover span:first-child img {
+        margin-left: 0;
+    }
+    main header nav:last-child > ul > li:first-child li:last-child {
+        display: block;
+    }
+    main header nav:last-child > ul > li:last-child li:nth-child(1),
+    main header nav:last-child > ul > li:last-child li:nth-child(2) {
+        display: none;
+    }
+    main header nav:last-child > ul > li:last-child li:last-child a {
+        font-size: 0;
+        gap: 0;
+    }
+    main header nav:last-child > ul > li:nth-child(2) img {
+        width: 8rem;
+    }
+    main h1{
+        font-size: 3rem;
+    }
+    main>p{
+        text-align: center;
+    }
+}

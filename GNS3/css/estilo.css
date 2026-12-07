@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: inter;
+    src: url(fonts/Inter_18pt-Regular.ttf);
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: inter, Arial, sans-serif;
+}
+
+header {
+    background-color: #0E0D1B;
+    padding: 1.5rem 3rem;
+}
+
+header ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+header li:first-child a {
+    display: block;
+    width: 3rem;
+    height: 3rem;
+    background-image: url(../img/logo-blanco.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    text-indent: -9999px;
+    overflow: hidden;
+}
+
+header li:nth-child(7) {
+    margin-left: auto;
+}
+
+header li:last-child {
+    border-left: 1px solid #353643;
+    padding-left: 2rem;
+}
+
+main {
+    background-color: #0F1C2C;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+}
+
+main>img {
+    width: 40%;
+}
+
+main section {
+    width: 45%;
+}
+
+main section img {
+    width: 7rem;
+}
+
+main section h2 {
+    color: white;
+    font-size: 2.5rem;
+    margin-top: 1rem;
+}
+
+main section h1 {
+    color: #868B93;
+    font-size: 4.2rem;
+    line-height: 1;
+    margin-bottom: 3rem;
+}
+
+main section p {
+    color: #AAB0B7;
+    font-size: 1.2rem;
+    margin-top: 0.3rem;
+}
+
+main section a {
+    color: white;
+}
+
+main section p:nth-child(4) {
+    display: flex;
+    gap: 0.7rem;
+    margin-bottom: 3rem;
+}
+
+main section p:nth-child(4) a {
+    padding: 1rem 3rem;
+    font-size: 1rem;
+    text-decoration: none;
+    border-radius: 0.2rem;
+}
+
+main section p:nth-child(4) a:first-child {
+    background-color: #50A556;
+    color: white;
+}
+
+main section p:nth-child(4) a:last-child {
+    background-color: white;
+    color: #0E0D1B;
+}
